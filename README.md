@@ -1,1 +1,0 @@
-# canli_kazanc
